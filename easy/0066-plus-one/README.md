@@ -64,8 +64,8 @@ The array represents the integer 9999. Incrementing by one gives 9999 + 1 = 1000
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 11.2 MB (beats 95.35%)  
-**Submitted:** 2026-11-30T18:48:03.490Z  
+**Memory:** 11.7 MB (beats 11.78%)  
+**Submitted:** 2026-12-05T20:45:50.727Z  
 
 ```cpp
 class Solution {
