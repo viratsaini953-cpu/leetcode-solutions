@@ -63,9 +63,9 @@ The optimal path with no stops from city 0 to 2 is marked in red and has cost 50
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 94.80%)  
-**Memory:** 17.4 MB (beats 79.59%)  
-**Submitted:** 2026-12-19T16:31:19.112Z  
+**Runtime:** 2 ms (beats 86.86%)  
+**Memory:** 17.5 MB (beats 79.62%)  
+**Submitted:** 2026-12-20T13:06:12.136Z  
 
 ```cpp
 class Solution {
