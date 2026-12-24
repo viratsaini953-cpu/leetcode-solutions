@@ -54,9 +54,9 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 12 ms (beats 33.01%)  
-**Memory:** 7.7 MB (beats 45.56%)  
-**Submitted:** 2026-12-24T13:50:30.867Z  
+**Runtime:** 1 ms (beats 78.16%)  
+**Memory:** 7.8 MB (beats 45.56%)  
+**Submitted:** 2026-12-24T13:52:07.225Z  
 
 ```cpp
 class Solution {
@@ -65,7 +65,15 @@ public:
         if(n==0 || n==1){
             return n;
         }
-        return fib(n-1)+fib(n-2);
+        int prev2=0;
+        int prev1=1;
+        int result=prev2;
+        for(int i=2;i<=n;i++){
+            result=prev1+prev2;
+            prev2=prev1;
+            prev1=result;
+        }
+        return result;
     }
 };
 ```
