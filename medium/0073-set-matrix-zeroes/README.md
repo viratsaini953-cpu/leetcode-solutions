@@ -48,9 +48,9 @@ Output: [[0,0,0,0],[0,4,5,0],[0,3,1,0]]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 30 ms (beats 8.30%)  
+**Runtime:** 28 ms (beats 10.96%)  
 **Memory:** 21.6 MB (beats 12.12%)  
-**Submitted:** 2026-12-26T08:05:16.050Z  
+**Submitted:** 2026-12-26T08:13:17.302Z  
 
 ```cpp
 class Solution {
