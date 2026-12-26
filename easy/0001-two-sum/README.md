@@ -60,43 +60,25 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 98.75%)  
-**Memory:** 14.6 MB (beats 61.65%)  
-**Submitted:** 2026-12-26T08:39:45.218Z  
+**Runtime:** 3 ms (beats 54.42%)  
+**Memory:** 15 MB (beats 11.45%)  
+**Submitted:** 2026-12-26T08:52:41.460Z  
 
 ```cpp
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        int j=nums.size()-1;
-        int i=0;
-        int r,c;
-        vector<int>ans=nums;
-        sort(nums.begin(),nums.end());
-        while(i<=j){
-            if(nums[i]+nums[j]==target){
-                r=nums[i];
-                c=nums[j];
-                break;
+        int n=nums.size();
+        map<int,int>mp;
+        for(int i=0;i<n;i++){
+            int a=nums[i];
+            int more=target-a;
+            if(mp.find(more)!=mp.end()){
+                return {mp[more],i};
             }
-            else if(nums[i]+nums[j]>target){
-                j--;
-            }
-            else{
-                i++;
-            }
+            mp[a]=i;
         }
-
-        int a = -1, b = -1;
-        for(int k = 0; k < ans.size(); k++) {
-            if(ans[k] == r && a == -1) {
-                a = k;
-            }
-            else if(ans[k] == c && b == -1 && k != a) {
-                b = k;
-            }
-        }
-        return {a,b};
+        return {};
     }
 };
 ```
