@@ -1,34 +1,16 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
-        int j=nums.size()-1;
-        int i=0;
-        int r,c;
-        vector<int>ans=nums;
-        sort(nums.begin(),nums.end());
-        while(i<=j){
-            if(nums[i]+nums[j]==target){
-                r=nums[i];
-                c=nums[j];
-                break;
+        int n=nums.size();
+        map<int,int>mp;
+        for(int i=0;i<n;i++){
+            int a=nums[i];
+            int more=target-a;
+            if(mp.find(more)!=mp.end()){
+                return {mp[more],i};
             }
-            else if(nums[i]+nums[j]>target){
-                j--;
-            }
-            else{
-                i++;
-            }
+            mp[a]=i;
         }
-
-        int a = -1, b = -1;
-        for(int k = 0; k < ans.size(); k++) {
-            if(ans[k] == r && a == -1) {
-                a = k;
-            }
-            else if(ans[k] == c && b == -1 && k != a) {
-                b = k;
-            }
-        }
-        return {a,b};
+        return {};
     }
 };
