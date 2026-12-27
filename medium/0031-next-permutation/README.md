@@ -22,6 +22,8 @@ The replacement must be **in place** and use only constant extra memory.
 
  
 
+Original
+C++
 **Example 1:**
 
 ```
@@ -56,41 +58,16 @@ Output: [1,5,1]
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 5.08%)  
-**Memory:** 15.8 MB (beats 51.02%)  
-**Submitted:** 2026-11-01T11:53:19.584Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 15.8 MB (beats 10.05%)  
+**Submitted:** 2026-12-27T06:34:10.887Z  
 
 ```cpp
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-        int piv=-1;
-        int n=nums.size();
-        for(int i=n-2;i>=0;i--){
-            if(nums[i]<nums[i+1]){
-                piv=i;
-                break;
-            }
-        }
-        if(piv==-1){
-            reverse(nums.begin(),nums.end());
-            return;
-        }
-        else{
-            for(int i=n-1;i>piv;i--){
-                if(nums[i]>nums[piv]){
-                    swap(nums[i],nums[piv]);
-                    break;
-                }
-            }
-            int i=piv+1;
-            int j=n-1;
-            while(i<=j){
-                swap(nums[i],nums[j]);
-                i++;
-                j--;
-            }
-        }
+        next_permutation(nums.begin(),nums.end());
+        // for(int x)
     }
 };
 ```
