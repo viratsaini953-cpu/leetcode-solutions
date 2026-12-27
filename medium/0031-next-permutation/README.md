@@ -59,15 +59,41 @@ Output: [1,5,1]
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 15.8 MB (beats 10.05%)  
-**Submitted:** 2026-12-27T06:34:10.887Z  
+**Memory:** 15.7 MB (beats 39.31%)  
+**Submitted:** 2026-12-27T16:39:44.909Z  
 
 ```cpp
 class Solution {
 public:
     void nextPermutation(vector<int>& nums) {
-        next_permutation(nums.begin(),nums.end());
-        // for(int x)
+        int n=nums.size();
+        int pivot=-1;
+        for(int i=n-2;i>=0;i--){
+            if(nums[i]<nums[i+1]){
+                pivot=i;
+                break;
+            }
+        }
+
+        if(pivot==-1){
+            reverse(nums.begin(),nums.end());
+            return;
+        }
+
+        for(int i=n-1;i>=0;i--){
+            if(nums[i]>nums[pivot]){
+                swap(nums[i],nums[pivot]);
+                break;
+            }
+        }
+
+
+        int i=pivot+1;
+        int j=n-1;
+        while(i<=j){
+            swap(nums[i++],nums[j--]);
+        }
+
     }
 };
 ```
