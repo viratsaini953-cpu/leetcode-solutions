@@ -54,9 +54,9 @@ Explanation: F(4) = F(3) + F(2) = 2 + 1 = 3.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 78.16%)  
-**Memory:** 7.8 MB (beats 45.56%)  
-**Submitted:** 2026-12-24T13:52:07.225Z  
+**Runtime:** 2 ms (beats 58.07%)  
+**Memory:** 7.6 MB (beats 69.38%)  
+**Submitted:** 2026-12-27T21:59:46.942Z  
 
 ```cpp
 class Solution {
