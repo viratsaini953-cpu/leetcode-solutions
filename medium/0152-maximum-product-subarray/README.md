@@ -41,9 +41,9 @@ Explanation: The result cannot be 2, because [-2,-1] is not a subarray.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 409 ms (beats 5.03%)  
-**Memory:** 17.7 MB (beats 85.76%)  
-**Submitted:** 2026-12-28T10:39:22.754Z  
+**Runtime:** 412 ms (beats 5.03%)  
+**Memory:** 17.8 MB (beats 61.36%)  
+**Submitted:** 2026-12-28T10:55:05.813Z  
 
 ```cpp
 class Solution {
