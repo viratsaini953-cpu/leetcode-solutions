@@ -11,19 +11,23 @@
  */
 class Solution {
 public:
-    bool helper(TreeNode* root,TreeNode* min,TreeNode* max){
+    void inorder(vector<int>& arr,TreeNode* root){
         if(root==NULL){
-            return true;
+            return;
         }
-        if(min!=NULL && root->val<=min->val){
-            return false;
-        }
-        if(max!=NULL && root->val>=max->val){
-            return false;
-        }
-        return helper(root->left,min,root) && helper(root->right,root,max);
+        inorder(arr,root->left);
+        arr.push_back(root->val);
+        inorder(arr,root->right);
     }
     bool isValidBST(TreeNode* root) {
-        return helper(root,NULL,NULL);
+        vector<int>arr;
+        inorder(arr,root);
+        int n=arr.size();
+        for(int i=0;i<n-1;i++){
+            if(arr[i]>=arr[i+1]){
+                return false;
+            }
+        }
+        return true;
     }
 };
