@@ -42,8 +42,8 @@ Explanation: The root node's value is 5 but its right child's value is 4.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 21.9 MB (beats 41.81%)  
-**Submitted:** 2026-10-29T16:08:47.180Z  
+**Memory:** 22.1 MB (beats 12.32%)  
+**Submitted:** 2026-12-31T18:04:35.583Z  
 
 ```cpp
 /**
@@ -59,20 +59,24 @@ Explanation: The root node's value is 5 but its right child's value is 4.
  */
 class Solution {
 public:
-    bool helper(TreeNode* root,TreeNode* min,TreeNode* max){
+    void inorder(vector<int>& arr,TreeNode* root){
         if(root==NULL){
-            return true;
+            return;
         }
-        if(min!=NULL && root->val<=min->val){
-            return false;
-        }
-        if(max!=NULL && root->val>=max->val){
-            return false;
-        }
-        return helper(root->left,min,root) && helper(root->right,root,max);
+        inorder(arr,root->left);
+        arr.push_back(root->val);
+        inorder(arr,root->right);
     }
     bool isValidBST(TreeNode* root) {
-        return helper(root,NULL,NULL);
+        vector<int>arr;
+        inorder(arr,root);
+        int n=arr.size();
+        for(int i=0;i<n-1;i++){
+            if(arr[i]>=arr[i+1]){
+                return false;
+            }
+        }
+        return true;
     }
 };
 ```
