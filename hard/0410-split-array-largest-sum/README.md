@@ -46,8 +46,8 @@ The best way is to split it into [1,2,3] and [4,5], where the largest sum among 
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.5 MB (beats 14.49%)  
-**Submitted:** 2026-12-31T03:18:44.163Z  
+**Memory:** 10.4 MB (beats 35.53%)  
+**Submitted:** 2026-12-31T08:48:18.695Z  
 
 ```cpp
 class Solution {
