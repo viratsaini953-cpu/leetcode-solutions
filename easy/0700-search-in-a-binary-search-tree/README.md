@@ -39,8 +39,8 @@ Output: []
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 35.5 MB (beats 55.69%)  
-**Submitted:** 2026-10-31T04:13:29.385Z  
+**Memory:** 35.5 MB (beats 31.87%)  
+**Submitted:** 2026-12-31T17:49:22.171Z  
 
 ```cpp
 /**
